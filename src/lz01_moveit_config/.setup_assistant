@@ -1,0 +1,25 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: robot_description
+    relative_path: models/lz01/LZ01_Lite_V3.urdf
+  srdf:
+    relative_path: config/LZ01_Lite_V3.srdf
+  package_settings:
+    author_name: yvjia
+    author_email: musizhan387@gmail.com
+    generated_timestamp: 1783933368
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity
+  modified_urdf:
+    xacros:
+      - control_xacro
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity
